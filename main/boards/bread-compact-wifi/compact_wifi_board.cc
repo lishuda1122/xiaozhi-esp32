@@ -9,6 +9,7 @@
 #include "lamp_controller.h"
 #include "motor_controller.h"
 // MotorController: two-wheel drive via MCP tools self.car.* (GPIO10-13).
+// Chinese build variant: wake word nihaoxiaozhi.
 #include "led/single_led.h"
 #include "assets/lang_config.h"
 

@@ -20,6 +20,7 @@ os.chdir(Path(__file__).resolve().parent.parent)
 
 
 _DEFAULT_IDF_VERSION = (6, 0, 2)
+# Fork build: default to zh-CN so the default wake word is nihaoxiaozhi.
 _DEFAULT_LANGUAGE = "zh-CN"
 
 _LITE_WAKE_WORD_TARGETS = {"esp32c3", "esp32c5", "esp32c6"}
