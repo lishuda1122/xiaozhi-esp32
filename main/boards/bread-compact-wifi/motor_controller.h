@@ -1,3 +1,4 @@
+// Verified against xiaozhi-esp32 main @ 2aadcead (ESP-IDF v6.1 / MCP ToolResult API).
 // motor_controller.h
 // 给小智（xiaozhi-esp32）加两轮直流电机控制，注册 5 个 MCP 工具供云端模型调用。
 // 适配硬件：mini L298N（无 ENA/ENB，只能正反转）+ 两个 N20 电机。
