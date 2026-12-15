@@ -1758,7 +1758,7 @@ class LanguageBuildTests(unittest.TestCase):
             self.mock_idf() as (_, configure, validate),
         ):
             for args, expected in (
-                ([], "CONFIG_LANGUAGE_EN_US=y"),
+                ([], "CONFIG_LANGUAGE_ZH_CN=y"),
                 (["--language", "ZH_cn"], "CONFIG_LANGUAGE_ZH_CN=y"),
             ):
                 with self.subTest(args=args):

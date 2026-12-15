@@ -8,6 +8,7 @@
 #include "mcp_server.h"
 #include "lamp_controller.h"
 #include "motor_controller.h"
+// MotorController: two-wheel drive via MCP tools self.car.* (GPIO10-13).
 #include "led/single_led.h"
 #include "assets/lang_config.h"
 
